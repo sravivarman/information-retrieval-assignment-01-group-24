@@ -41,6 +41,7 @@ Thumbs.db
 /cloudflared
 /cloudflared.exe
 
-# Private relevance assessments
-pooled_evaluation.json
-validated_lab_assessment.json
+# Allow only the repository-root approved assessment under this filename.
+pooled_evaluation*.json
+!/pooled_evaluation.json
+validated_lab_assessment*.json

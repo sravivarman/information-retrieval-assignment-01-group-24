@@ -35,7 +35,9 @@ def collection_signature(documents):
     return h.hexdigest()
 
 
-POOL_PATH = Path(__file__).resolve().parent / 'pooled_evaluation.json'
+BUNDLED_POOL_PATH = Path(__file__).resolve().parent / 'pooled_evaluation.json'
+LOCAL_POOL_PATH = BUNDLED_POOL_PATH.with_name('pooled_evaluation.local.json')
+APPROVED_POOL_SHA256 = '4669677c26dfe0f0adcd33fd17c243f76e33b4c70af648cf5d34891c0ae73063'
 
 
 def pool_protocol(query_ids, mode='AND', depth=10):
@@ -95,7 +97,7 @@ def decode_pool(raw, signature, ids):
 
 
 def save_pool(data, path=None):
-    path = POOL_PATH if path is None else path
+    path = LOCAL_POOL_PATH if path is None else path
     temporary = None
     try:
         with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=path.parent,
@@ -113,7 +115,7 @@ def pool_csv(label, rows):
                        label.lower().replace(' ', '_') + '.csv', 'text/csv')
 
 
-def render_pooled_evaluation(documents):
+def render_pooled_evaluation(documents, *, use_bundled=False):
     import platform
     from itertools import combinations
     from evaluation import POOL_QUERY_IDS, build_pools, pool_membership, score_pools
@@ -128,6 +130,19 @@ def render_pooled_evaluation(documents):
     if state.get('pool_signature') != signature:
         state.pool_signature = signature
         state.pool_data = None
+        state.pool_bundle_restored = False
+        if use_bundled and BUNDLED_POOL_PATH.is_file():
+            try:
+                raw = BUNDLED_POOL_PATH.read_bytes()
+                if hashlib.sha256(raw).hexdigest() != APPROVED_POOL_SHA256:
+                    raise ValueError('Approved checksum does not match.')
+                bundled = decode_pool(raw, signature, docmap)
+                if bundled['protocol'] != pool_protocol(POOL_QUERY_IDS):
+                    raise ValueError('Bundled evaluation protocol does not match.')
+                state.pool_data = bundled
+                state.pool_bundle_restored = True
+            except (ValueError, KeyError, TypeError, AttributeError, OSError) as exc:
+                st.warning(f'Bundled relevance assessment could not be restored: {exc}')
     data = state.pool_data
     with st.expander('Start or restore an experiment', expanded=data is None):
         with st.expander('Advanced protocol settings'):
@@ -146,17 +161,22 @@ def render_pooled_evaluation(documents):
                 state.pool_data = data = dict(version=1, signature=signature, protocol=protocol,
                     runs=runs, pools=pool_membership(runs), judgments={}, performance=performance,
                     environment=platform.platform(), python=platform.python_version())
+                state.pool_bundle_restored = False
             except ValueError as exc:
                 st.error(str(exc))
         upload = st.file_uploader('Pooled assessment JSON', type=['json'])
         if st.button('Restore pooled assessment', disabled=data is not None and not replace):
             try:
-                raw = upload.getvalue() if upload else POOL_PATH.read_bytes()
+                path = LOCAL_POOL_PATH if LOCAL_POOL_PATH.exists() else BUNDLED_POOL_PATH
+                raw = upload.getvalue() if upload else path.read_bytes()
                 state.pool_data = data = decode_pool(raw, signature, docmap)
+                state.pool_bundle_restored = False
             except (ValueError, KeyError, TypeError, AttributeError, OSError) as exc:
                 st.error(f'Could not restore assessment: {exc}')
     if data is None:
         return
+    if state.pool_bundle_restored:
+        st.success('Bundled relevance assessment restored automatically.')
     pools, judgments, runs = data['pools'], data['judgments'], data['runs']
     protocol = data['protocol']
     total = sum(map(len, pools.values()))
@@ -253,7 +273,7 @@ def render_pooled_evaluation(documents):
     st.download_button('Download pooled assessment JSON', json.dumps(data, indent=2),
                        'pooled_evaluation.json', 'application/json')
     overwrite = st.checkbox('Confirm replacement of the existing local pooled save')
-    if st.button('Save pooled progress', disabled=POOL_PATH.exists() and not overwrite):
+    if st.button('Save pooled progress', disabled=LOCAL_POOL_PATH.exists() and not overwrite):
         try:
             save_pool(data)
             st.success('Pooled assessment saved.')

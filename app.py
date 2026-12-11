@@ -817,7 +817,7 @@ with index_tab:
 
 
 with evaluation_tab:
-    render_pooled_evaluation(documents)
+    render_pooled_evaluation(documents, use_bundled=not is_upload and not errors)
 
 
 with phrase_tab:

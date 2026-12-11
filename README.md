@@ -7,7 +7,7 @@ This Information Retrieval assignment demonstrates end-to-end retrieval through 
 - GitHub repository [information-retrieval-assignment-01-group-24](https://github.com/sravivarman/information-retrieval-assignment-01-group-24)
 - Branch `main`
 
-For a fresh setup, clone the repository to obtain the application, setup files, and all 65 original documents under `dataset/`. Run from the project root containing `app.py` and `dataset/`. Use the separately supplied private `pooled_evaluation.json` to restore the approved judgments.
+For a fresh setup, clone the repository to obtain the application, setup files, and all 65 original documents under `dataset/`. Run from the project root containing `app.py` and `dataset/`. The approved pooled assessment is bundled and restores automatically for the original dataset.
 
 ## Install and run
 
@@ -101,7 +101,7 @@ These measurements were recorded during a previous Virtual Lab run. Versions and
 5. **Compare phrase indexes.** Open **Phrase Retrieval**, click **Build Phrase Indexes**, and use the **Try "artificial neural networks"** shortcut. Compare biword postings, positional offsets, and direct-scan results. Inspect the extra biword result to see where its adjacent pairs occur separately. Repeat with `renewable energy generation` and `power electronic converters`. Use **Run All Phrase Experiments** for the comparative table.
 6. **Compare dictionary search structures.** Open **Dictionary Search**, leave the B-tree at minimum degree 8, and click **Build BST and B-Tree**. Enter `power converter` and click **Search both dictionaries**. Use **Run All Dictionary Experiments** to capture the multi-query comparison. Record tree lookup and end-to-end query times separately.
 7. **Demonstrate tolerant retrieval.** Open **Tolerant Retrieval**, leave the gram length at 3, and click **Build K-gram Index**. Enter `comput*` and click **Search wildcards**. Then enter `converer`, click **Find corrections**, select `converter`, and click **Retrieve selected correction**. Use **Run Tolerant Retrieval Experiments** for the wildcard and spelling comparison tables.
-8. **Collect evidence.** Capture the frontend results and experimental tables for your report. When using an export button, confirm the file appears in your browser's download location and opens correctly. Keep the approved assessment JSON private.
+8. **Collect evidence.** Capture the frontend results and experimental tables for your report. When using an export button, confirm the file appears in your browser's download location and opens correctly. Keep custom judgments and locally saved assessment files private.
 
 ## Eight-tab workflow
 
@@ -120,12 +120,11 @@ Numeric tokens are retained in interactive preprocessing. E08 retains numeric re
 
 ## Restore the approved assessment
 
-The approved `pooled_evaluation.json` is supplied privately and is excluded from the public repository. The deterministic loader orders relative path components case-insensitively with an exact-path tie-break to preserve the approved document IDs across Windows and Linux.
+1. Select **Existing Dataset** and click **Load Dataset**. The original collection and compatible bundled assessment are verified automatically.
+2. Open **Retrieval Evaluation** and look for **Bundled relevance assessment restored automatically**. Confirm 119/119 judgments, 63 relevant, 56 not relevant, zero unjudged and 80 rankings. No JSON upload is required.
+3. Enable **Show pooled effectiveness evaluation** for aggregate and query-level results and the E04/E05/E06 comparison. The bundled rankings and judgments are frozen. Its optional timing fields reflect the environment identified in the assessment, while the report uses fresh Virtual Lab measurements.
 
-1. Load the original dataset and open **Retrieval Evaluation**.
-2. Open **Start or restore an experiment**. Select the private file in **Pooled assessment JSON** or place it beside `app.py`. Click **Restore pooled assessment**.
-3. Confirm 119/119 judgments, 63 relevant, 56 not relevant and zero unjudged. The frozen protocol uses ten queries, E01–E08, AND retrieval, pool depth 10 and evaluation cutoff 10.
-4. Enable **Show pooled effectiveness evaluation**. Inspect performance, query-level and aggregate metrics, provenance, and the E04/E05/E06 morphology comparison. JSON and CSV downloads are generated in memory.
+For a custom collection, use **Generate relevance pools** or upload a compatible JSON using **Pooled assessment JSON** and click **Restore pooled assessment**. A mismatched collection cannot restore the bundled judgments. **Save pooled progress** writes to `pooled_evaluation.local.json`, so it leaves the bundled assessment unchanged. Keep local saves and custom exports private.
 
 A new protocol requires compatible judgments. Keep an export before replacing the session or local save. Precision uses fixed cutoffs. Recall, F1 and AP/MAP are relative to the judged pool. Recall, F1 and AP are undefined for zero-relevant pools. The approved set includes eight independently human-assessed and 111 AI-assisted, user-approved judgments.
 
@@ -135,16 +134,16 @@ Run from the public distribution Git checkout because the runner records `git re
 
 ```bash
 git rev-parse HEAD
-python virtual_lab_evaluation.py --assessment /workspace/private/pooled_evaluation.json --output-dir /workspace/private/fresh_evaluation
+python virtual_lab_evaluation.py --assessment pooled_evaluation.json --output-dir /workspace/private/fresh_evaluation
 ```
 
-Place the approved assessment at the private path before running. The output parent must exist and the output directory must be new. Keep both the assessment and the generated validated assessment private. The runner checks the checksum, collection signature, 80 rankings, pool provenance and all 119 judgments. To inspect fresh measurements in Streamlit, upload the generated `validated_lab_assessment.json` using the same restore controls.
+The output parent must exist and the output directory must be new. Keep generated assessment output private. The runner checks the checksum, collection signature, 80 rankings, pool provenance and all 119 judgments. To inspect fresh measurements in Streamlit, upload the generated `validated_lab_assessment.json` using the same restore controls.
 
 ## Prepare the assignment submission
 
 1. Include the Streamlit source, supporting files, original dataset, and this README.
 2. Include the report with experimental tables, your interpretation of the results, and screenshots or a short recording of the running application.
-3. Save the result exports and demo evidence in persistent storage and open them there to verify they are usable. Keep a separate private backup of the approved assessment JSON. On a fresh checkout, follow [Restore the approved assessment](#restore-the-approved-assessment) and confirm **119/119** judgments.
+3. Save the result exports and demo evidence in persistent storage and open them there to verify they are usable. On a fresh checkout, follow [Restore the approved assessment](#restore-the-approved-assessment) and confirm **119/119** judgments.
 
 ## Experiments and interpretation
 

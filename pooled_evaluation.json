@@ -1,0 +1,3030 @@
+{
+  "version": 1,
+  "signature": "914de164cc269f823f2ead89db14a43a50e4418611eb3384cff7f3ced3ee8a95",
+  "protocol": {
+    "queries": [
+      {
+        "query_id": "Q01",
+        "query": "artificial neural networks",
+        "need": "Documents explaining neural network concepts, architectures or applications."
+      },
+      {
+        "query_id": "Q03",
+        "query": "induction motor",
+        "need": "Documents substantially discussing induction motors."
+      },
+      {
+        "query_id": "Q04",
+        "query": "synchronous machines",
+        "need": "Documents substantially discussing synchronous generators or motors."
+      },
+      {
+        "query_id": "Q05",
+        "query": "lithium ion batteries",
+        "need": "Documents explaining lithium-ion battery technology or performance."
+      },
+      {
+        "query_id": "Q06",
+        "query": "DC DC converters",
+        "need": "Documents explaining DC-to-DC conversion or converter design."
+      },
+      {
+        "query_id": "Q07",
+        "query": "power electronic converters",
+        "need": "Documents substantially discussing power electronic conversion."
+      },
+      {
+        "query_id": "Q08",
+        "query": "grid-forming inverters",
+        "need": "Documents explaining grid-forming inverter design, control or performance."
+      },
+      {
+        "query_id": "Q10",
+        "query": "voltage stability",
+        "need": "Documents discussing power-system voltage stability."
+      },
+      {
+        "query_id": "Q11",
+        "query": "renewable energy generation",
+        "need": "Documents discussing or reporting renewable electricity generation."
+      },
+      {
+        "query_id": "Q15",
+        "query": "50 Hz frequency",
+        "need": "Documents substantively discussing 50 Hz electrical frequency or operation."
+      }
+    ],
+    "mode": "AND",
+    "depth": 10,
+    "cutoff": 10,
+    "repetitions": 3,
+    "configurations": [
+      [
+        "E01",
+        "Baseline",
+        {
+          "lowercase": false,
+          "stopword_removal": false,
+          "hyphen_mode": "preserve",
+          "numeric_removal": false,
+          "morphology": "none"
+        }
+      ],
+      [
+        "E02",
+        "Lowercase",
+        {
+          "lowercase": true,
+          "stopword_removal": false,
+          "hyphen_mode": "preserve",
+          "numeric_removal": false,
+          "morphology": "none"
+        }
+      ],
+      [
+        "E03",
+        "Stop-word removal",
+        {
+          "lowercase": true,
+          "stopword_removal": true,
+          "hyphen_mode": "preserve",
+          "numeric_removal": false,
+          "morphology": "none"
+        }
+      ],
+      [
+        "E04",
+        "Hyphen splitting",
+        {
+          "lowercase": true,
+          "stopword_removal": true,
+          "hyphen_mode": "split",
+          "numeric_removal": false,
+          "morphology": "none"
+        }
+      ],
+      [
+        "E05",
+        "Porter stemming",
+        {
+          "lowercase": true,
+          "stopword_removal": true,
+          "hyphen_mode": "split",
+          "numeric_removal": false,
+          "morphology": "stemming"
+        }
+      ],
+      [
+        "E06",
+        "WordNet lemmatization",
+        {
+          "lowercase": true,
+          "stopword_removal": true,
+          "hyphen_mode": "split",
+          "numeric_removal": false,
+          "morphology": "lemmatization"
+        }
+      ],
+      [
+        "E07",
+        "Hyphen merging",
+        {
+          "lowercase": true,
+          "stopword_removal": true,
+          "hyphen_mode": "merge",
+          "numeric_removal": false,
+          "morphology": "none"
+        }
+      ],
+      [
+        "E08",
+        "Numerical removal",
+        {
+          "lowercase": true,
+          "stopword_removal": true,
+          "hyphen_mode": "split",
+          "numeric_removal": true,
+          "morphology": "none"
+        }
+      ]
+    ]
+  },
+  "runs": [
+    {
+      "configuration": "E01",
+      "query_id": "Q01",
+      "tokens": [
+        "artificial",
+        "neural",
+        "networks"
+      ],
+      "retrieved_count": 5,
+      "ids": [
+        2,
+        37,
+        3,
+        35,
+        30
+      ]
+    },
+    {
+      "configuration": "E01",
+      "query_id": "Q03",
+      "tokens": [
+        "induction",
+        "motor"
+      ],
+      "retrieved_count": 15,
+      "ids": [
+        9,
+        7,
+        6,
+        14,
+        11,
+        39,
+        8,
+        38,
+        5,
+        10
+      ]
+    },
+    {
+      "configuration": "E01",
+      "query_id": "Q04",
+      "tokens": [
+        "synchronous",
+        "machines"
+      ],
+      "retrieved_count": 15,
+      "ids": [
+        38,
+        49,
+        12,
+        41,
+        44,
+        9,
+        11,
+        39,
+        6,
+        7
+      ]
+    },
+    {
+      "configuration": "E01",
+      "query_id": "Q05",
+      "tokens": [
+        "lithium",
+        "ion",
+        "batteries"
+      ],
+      "retrieved_count": 2,
+      "ids": [
+        16,
+        15
+      ]
+    },
+    {
+      "configuration": "E01",
+      "query_id": "Q06",
+      "tokens": [
+        "DC",
+        "converters"
+      ],
+      "retrieved_count": 19,
+      "ids": [
+        35,
+        32,
+        37,
+        40,
+        31,
+        20,
+        33,
+        21,
+        22,
+        49
+      ]
+    },
+    {
+      "configuration": "E01",
+      "query_id": "Q07",
+      "tokens": [
+        "power",
+        "electronic",
+        "converters"
+      ],
+      "retrieved_count": 12,
+      "ids": [
+        35,
+        49,
+        50,
+        36,
+        31,
+        37,
+        20,
+        38,
+        40,
+        17
+      ]
+    },
+    {
+      "configuration": "E01",
+      "query_id": "Q08",
+      "tokens": [
+        "grid-forming",
+        "inverters"
+      ],
+      "retrieved_count": 9,
+      "ids": [
+        49,
+        45,
+        35,
+        44,
+        46,
+        43,
+        50,
+        42,
+        34
+      ]
+    },
+    {
+      "configuration": "E01",
+      "query_id": "Q10",
+      "tokens": [
+        "voltage",
+        "stability"
+      ],
+      "retrieved_count": 25,
+      "ids": [
+        34,
+        35,
+        33,
+        31,
+        49,
+        32,
+        36,
+        44,
+        40,
+        45
+      ]
+    },
+    {
+      "configuration": "E01",
+      "query_id": "Q11",
+      "tokens": [
+        "renewable",
+        "energy",
+        "generation"
+      ],
+      "retrieved_count": 21,
+      "ids": [
+        35,
+        51,
+        49,
+        37,
+        44,
+        48,
+        16,
+        32,
+        42,
+        31
+      ]
+    },
+    {
+      "configuration": "E01",
+      "query_id": "Q15",
+      "tokens": [
+        "50",
+        "Hz",
+        "frequency"
+      ],
+      "retrieved_count": 18,
+      "ids": [
+        44,
+        49,
+        42,
+        35,
+        12,
+        45,
+        41,
+        22,
+        25,
+        20
+      ]
+    },
+    {
+      "configuration": "E02",
+      "query_id": "Q01",
+      "tokens": [
+        "artificial",
+        "neural",
+        "networks"
+      ],
+      "retrieved_count": 6,
+      "ids": [
+        2,
+        37,
+        3,
+        35,
+        1,
+        30
+      ]
+    },
+    {
+      "configuration": "E02",
+      "query_id": "Q03",
+      "tokens": [
+        "induction",
+        "motor"
+      ],
+      "retrieved_count": 15,
+      "ids": [
+        9,
+        7,
+        6,
+        14,
+        11,
+        39,
+        8,
+        5,
+        38,
+        10
+      ]
+    },
+    {
+      "configuration": "E02",
+      "query_id": "Q04",
+      "tokens": [
+        "synchronous",
+        "machines"
+      ],
+      "retrieved_count": 16,
+      "ids": [
+        38,
+        49,
+        12,
+        41,
+        11,
+        44,
+        9,
+        39,
+        6,
+        7
+      ]
+    },
+    {
+      "configuration": "E02",
+      "query_id": "Q05",
+      "tokens": [
+        "lithium",
+        "ion",
+        "batteries"
+      ],
+      "retrieved_count": 2,
+      "ids": [
+        16,
+        15
+      ]
+    },
+    {
+      "configuration": "E02",
+      "query_id": "Q06",
+      "tokens": [
+        "dc",
+        "converters"
+      ],
+      "retrieved_count": 21,
+      "ids": [
+        35,
+        33,
+        32,
+        40,
+        37,
+        20,
+        31,
+        21,
+        24,
+        49
+      ]
+    },
+    {
+      "configuration": "E02",
+      "query_id": "Q07",
+      "tokens": [
+        "power",
+        "electronic",
+        "converters"
+      ],
+      "retrieved_count": 14,
+      "ids": [
+        35,
+        49,
+        20,
+        50,
+        37,
+        36,
+        31,
+        48,
+        40,
+        38
+      ]
+    },
+    {
+      "configuration": "E02",
+      "query_id": "Q08",
+      "tokens": [
+        "grid-forming",
+        "inverters"
+      ],
+      "retrieved_count": 10,
+      "ids": [
+        49,
+        45,
+        44,
+        35,
+        43,
+        50,
+        46,
+        52,
+        42,
+        34
+      ]
+    },
+    {
+      "configuration": "E02",
+      "query_id": "Q10",
+      "tokens": [
+        "voltage",
+        "stability"
+      ],
+      "retrieved_count": 26,
+      "ids": [
+        34,
+        35,
+        33,
+        49,
+        31,
+        32,
+        44,
+        36,
+        40,
+        45
+      ]
+    },
+    {
+      "configuration": "E02",
+      "query_id": "Q11",
+      "tokens": [
+        "renewable",
+        "energy",
+        "generation"
+      ],
+      "retrieved_count": 29,
+      "ids": [
+        53,
+        35,
+        49,
+        48,
+        51,
+        37,
+        44,
+        50,
+        63,
+        32
+      ]
+    },
+    {
+      "configuration": "E02",
+      "query_id": "Q15",
+      "tokens": [
+        "50",
+        "hz",
+        "frequency"
+      ],
+      "retrieved_count": 19,
+      "ids": [
+        44,
+        49,
+        42,
+        35,
+        12,
+        41,
+        45,
+        22,
+        25,
+        20
+      ]
+    },
+    {
+      "configuration": "E03",
+      "query_id": "Q01",
+      "tokens": [
+        "artificial",
+        "neural",
+        "networks"
+      ],
+      "retrieved_count": 6,
+      "ids": [
+        2,
+        37,
+        3,
+        35,
+        1,
+        30
+      ]
+    },
+    {
+      "configuration": "E03",
+      "query_id": "Q03",
+      "tokens": [
+        "induction",
+        "motor"
+      ],
+      "retrieved_count": 15,
+      "ids": [
+        9,
+        7,
+        6,
+        14,
+        11,
+        39,
+        8,
+        5,
+        38,
+        10
+      ]
+    },
+    {
+      "configuration": "E03",
+      "query_id": "Q04",
+      "tokens": [
+        "synchronous",
+        "machines"
+      ],
+      "retrieved_count": 16,
+      "ids": [
+        38,
+        49,
+        12,
+        41,
+        11,
+        44,
+        9,
+        39,
+        6,
+        7
+      ]
+    },
+    {
+      "configuration": "E03",
+      "query_id": "Q05",
+      "tokens": [
+        "lithium",
+        "ion",
+        "batteries"
+      ],
+      "retrieved_count": 2,
+      "ids": [
+        16,
+        15
+      ]
+    },
+    {
+      "configuration": "E03",
+      "query_id": "Q06",
+      "tokens": [
+        "dc",
+        "converters"
+      ],
+      "retrieved_count": 21,
+      "ids": [
+        35,
+        33,
+        32,
+        40,
+        37,
+        20,
+        31,
+        21,
+        24,
+        49
+      ]
+    },
+    {
+      "configuration": "E03",
+      "query_id": "Q07",
+      "tokens": [
+        "power",
+        "electronic",
+        "converters"
+      ],
+      "retrieved_count": 14,
+      "ids": [
+        35,
+        49,
+        20,
+        50,
+        37,
+        36,
+        31,
+        48,
+        40,
+        38
+      ]
+    },
+    {
+      "configuration": "E03",
+      "query_id": "Q08",
+      "tokens": [
+        "grid-forming",
+        "inverters"
+      ],
+      "retrieved_count": 10,
+      "ids": [
+        49,
+        45,
+        44,
+        35,
+        43,
+        50,
+        46,
+        52,
+        42,
+        34
+      ]
+    },
+    {
+      "configuration": "E03",
+      "query_id": "Q10",
+      "tokens": [
+        "voltage",
+        "stability"
+      ],
+      "retrieved_count": 26,
+      "ids": [
+        34,
+        35,
+        33,
+        49,
+        31,
+        32,
+        44,
+        36,
+        40,
+        45
+      ]
+    },
+    {
+      "configuration": "E03",
+      "query_id": "Q11",
+      "tokens": [
+        "renewable",
+        "energy",
+        "generation"
+      ],
+      "retrieved_count": 29,
+      "ids": [
+        53,
+        35,
+        49,
+        48,
+        51,
+        37,
+        44,
+        50,
+        63,
+        32
+      ]
+    },
+    {
+      "configuration": "E03",
+      "query_id": "Q15",
+      "tokens": [
+        "50",
+        "hz",
+        "frequency"
+      ],
+      "retrieved_count": 19,
+      "ids": [
+        44,
+        49,
+        42,
+        35,
+        12,
+        41,
+        45,
+        22,
+        25,
+        20
+      ]
+    },
+    {
+      "configuration": "E04",
+      "query_id": "Q01",
+      "tokens": [
+        "artificial",
+        "neural",
+        "networks"
+      ],
+      "retrieved_count": 6,
+      "ids": [
+        2,
+        37,
+        3,
+        35,
+        1,
+        30
+      ]
+    },
+    {
+      "configuration": "E04",
+      "query_id": "Q03",
+      "tokens": [
+        "induction",
+        "motor"
+      ],
+      "retrieved_count": 15,
+      "ids": [
+        9,
+        7,
+        6,
+        14,
+        11,
+        39,
+        8,
+        5,
+        38,
+        10
+      ]
+    },
+    {
+      "configuration": "E04",
+      "query_id": "Q04",
+      "tokens": [
+        "synchronous",
+        "machines"
+      ],
+      "retrieved_count": 16,
+      "ids": [
+        38,
+        49,
+        12,
+        41,
+        11,
+        44,
+        9,
+        39,
+        6,
+        7
+      ]
+    },
+    {
+      "configuration": "E04",
+      "query_id": "Q05",
+      "tokens": [
+        "lithium",
+        "ion",
+        "batteries"
+      ],
+      "retrieved_count": 6,
+      "ids": [
+        16,
+        15,
+        17,
+        19,
+        18,
+        64
+      ]
+    },
+    {
+      "configuration": "E04",
+      "query_id": "Q06",
+      "tokens": [
+        "dc",
+        "converters"
+      ],
+      "retrieved_count": 21,
+      "ids": [
+        35,
+        33,
+        31,
+        32,
+        40,
+        37,
+        38,
+        20,
+        24,
+        49
+      ]
+    },
+    {
+      "configuration": "E04",
+      "query_id": "Q07",
+      "tokens": [
+        "power",
+        "electronic",
+        "converters"
+      ],
+      "retrieved_count": 14,
+      "ids": [
+        35,
+        49,
+        20,
+        50,
+        37,
+        31,
+        36,
+        48,
+        40,
+        38
+      ]
+    },
+    {
+      "configuration": "E04",
+      "query_id": "Q08",
+      "tokens": [
+        "grid",
+        "forming",
+        "inverters"
+      ],
+      "retrieved_count": 12,
+      "ids": [
+        49,
+        35,
+        45,
+        44,
+        50,
+        43,
+        33,
+        46,
+        34,
+        42
+      ]
+    },
+    {
+      "configuration": "E04",
+      "query_id": "Q10",
+      "tokens": [
+        "voltage",
+        "stability"
+      ],
+      "retrieved_count": 26,
+      "ids": [
+        34,
+        35,
+        49,
+        33,
+        31,
+        32,
+        44,
+        36,
+        40,
+        42
+      ]
+    },
+    {
+      "configuration": "E04",
+      "query_id": "Q11",
+      "tokens": [
+        "renewable",
+        "energy",
+        "generation"
+      ],
+      "retrieved_count": 29,
+      "ids": [
+        53,
+        35,
+        49,
+        48,
+        51,
+        37,
+        44,
+        50,
+        63,
+        32
+      ]
+    },
+    {
+      "configuration": "E04",
+      "query_id": "Q15",
+      "tokens": [
+        "50",
+        "hz",
+        "frequency"
+      ],
+      "retrieved_count": 19,
+      "ids": [
+        44,
+        49,
+        42,
+        35,
+        12,
+        41,
+        45,
+        22,
+        25,
+        36
+      ]
+    },
+    {
+      "configuration": "E05",
+      "query_id": "Q01",
+      "tokens": [
+        "artifici",
+        "neural",
+        "network"
+      ],
+      "retrieved_count": 8,
+      "ids": [
+        2,
+        37,
+        3,
+        35,
+        1,
+        30,
+        5,
+        31
+      ]
+    },
+    {
+      "configuration": "E05",
+      "query_id": "Q03",
+      "tokens": [
+        "induct",
+        "motor"
+      ],
+      "retrieved_count": 25,
+      "ids": [
+        9,
+        7,
+        6,
+        14,
+        11,
+        13,
+        41,
+        39,
+        38,
+        10
+      ]
+    },
+    {
+      "configuration": "E05",
+      "query_id": "Q04",
+      "tokens": [
+        "synchron",
+        "machin"
+      ],
+      "retrieved_count": 23,
+      "ids": [
+        38,
+        49,
+        12,
+        11,
+        39,
+        9,
+        13,
+        41,
+        44,
+        6
+      ]
+    },
+    {
+      "configuration": "E05",
+      "query_id": "Q05",
+      "tokens": [
+        "lithium",
+        "ion",
+        "batteri"
+      ],
+      "retrieved_count": 6,
+      "ids": [
+        16,
+        15,
+        17,
+        18,
+        19,
+        64
+      ]
+    },
+    {
+      "configuration": "E05",
+      "query_id": "Q06",
+      "tokens": [
+        "dc",
+        "convert"
+      ],
+      "retrieved_count": 31,
+      "ids": [
+        35,
+        31,
+        33,
+        32,
+        40,
+        9,
+        8,
+        21,
+        37,
+        6
+      ]
+    },
+    {
+      "configuration": "E05",
+      "query_id": "Q07",
+      "tokens": [
+        "power",
+        "electron",
+        "convert"
+      ],
+      "retrieved_count": 28,
+      "ids": [
+        35,
+        49,
+        34,
+        31,
+        32,
+        44,
+        40,
+        33,
+        20,
+        37
+      ]
+    },
+    {
+      "configuration": "E05",
+      "query_id": "Q08",
+      "tokens": [
+        "grid",
+        "form",
+        "invert"
+      ],
+      "retrieved_count": 17,
+      "ids": [
+        49,
+        45,
+        35,
+        48,
+        44,
+        33,
+        50,
+        43,
+        46,
+        37
+      ]
+    },
+    {
+      "configuration": "E05",
+      "query_id": "Q10",
+      "tokens": [
+        "voltag",
+        "stabil"
+      ],
+      "retrieved_count": 29,
+      "ids": [
+        34,
+        35,
+        49,
+        33,
+        31,
+        32,
+        44,
+        36,
+        40,
+        8
+      ]
+    },
+    {
+      "configuration": "E05",
+      "query_id": "Q11",
+      "tokens": [
+        "renew",
+        "energi",
+        "gener"
+      ],
+      "retrieved_count": 36,
+      "ids": [
+        53,
+        35,
+        49,
+        51,
+        48,
+        37,
+        44,
+        34,
+        50,
+        63
+      ]
+    },
+    {
+      "configuration": "E05",
+      "query_id": "Q15",
+      "tokens": [
+        "50",
+        "hz",
+        "frequenc"
+      ],
+      "retrieved_count": 19,
+      "ids": [
+        44,
+        49,
+        35,
+        42,
+        12,
+        41,
+        45,
+        22,
+        25,
+        36
+      ]
+    },
+    {
+      "configuration": "E06",
+      "query_id": "Q01",
+      "tokens": [
+        "artificial",
+        "neural",
+        "network"
+      ],
+      "retrieved_count": 8,
+      "ids": [
+        2,
+        37,
+        3,
+        35,
+        1,
+        30,
+        5,
+        31
+      ]
+    },
+    {
+      "configuration": "E06",
+      "query_id": "Q03",
+      "tokens": [
+        "induction",
+        "motor"
+      ],
+      "retrieved_count": 15,
+      "ids": [
+        9,
+        7,
+        6,
+        14,
+        11,
+        39,
+        38,
+        8,
+        5,
+        10
+      ]
+    },
+    {
+      "configuration": "E06",
+      "query_id": "Q04",
+      "tokens": [
+        "synchronous",
+        "machine"
+      ],
+      "retrieved_count": 22,
+      "ids": [
+        38,
+        49,
+        11,
+        39,
+        12,
+        9,
+        41,
+        13,
+        6,
+        44
+      ]
+    },
+    {
+      "configuration": "E06",
+      "query_id": "Q05",
+      "tokens": [
+        "lithium",
+        "ion",
+        "battery"
+      ],
+      "retrieved_count": 6,
+      "ids": [
+        16,
+        15,
+        17,
+        18,
+        19,
+        64
+      ]
+    },
+    {
+      "configuration": "E06",
+      "query_id": "Q06",
+      "tokens": [
+        "dc",
+        "converter"
+      ],
+      "retrieved_count": 25,
+      "ids": [
+        35,
+        31,
+        33,
+        32,
+        40,
+        9,
+        21,
+        37,
+        22,
+        6
+      ]
+    },
+    {
+      "configuration": "E06",
+      "query_id": "Q07",
+      "tokens": [
+        "power",
+        "electronic",
+        "converter"
+      ],
+      "retrieved_count": 16,
+      "ids": [
+        35,
+        49,
+        31,
+        40,
+        20,
+        50,
+        37,
+        6,
+        36,
+        48
+      ]
+    },
+    {
+      "configuration": "E06",
+      "query_id": "Q08",
+      "tokens": [
+        "grid",
+        "form",
+        "inverter"
+      ],
+      "retrieved_count": 17,
+      "ids": [
+        49,
+        45,
+        35,
+        48,
+        44,
+        33,
+        50,
+        43,
+        46,
+        37
+      ]
+    },
+    {
+      "configuration": "E06",
+      "query_id": "Q10",
+      "tokens": [
+        "voltage",
+        "stability"
+      ],
+      "retrieved_count": 26,
+      "ids": [
+        34,
+        35,
+        49,
+        33,
+        31,
+        32,
+        44,
+        36,
+        40,
+        42
+      ]
+    },
+    {
+      "configuration": "E06",
+      "query_id": "Q11",
+      "tokens": [
+        "renewable",
+        "energy",
+        "generation"
+      ],
+      "retrieved_count": 29,
+      "ids": [
+        53,
+        35,
+        49,
+        48,
+        51,
+        37,
+        44,
+        50,
+        63,
+        32
+      ]
+    },
+    {
+      "configuration": "E06",
+      "query_id": "Q15",
+      "tokens": [
+        "50",
+        "hz",
+        "frequency"
+      ],
+      "retrieved_count": 19,
+      "ids": [
+        44,
+        49,
+        35,
+        42,
+        12,
+        41,
+        45,
+        22,
+        25,
+        36
+      ]
+    },
+    {
+      "configuration": "E07",
+      "query_id": "Q01",
+      "tokens": [
+        "artificial",
+        "neural",
+        "networks"
+      ],
+      "retrieved_count": 6,
+      "ids": [
+        2,
+        37,
+        3,
+        35,
+        1,
+        30
+      ]
+    },
+    {
+      "configuration": "E07",
+      "query_id": "Q03",
+      "tokens": [
+        "induction",
+        "motor"
+      ],
+      "retrieved_count": 15,
+      "ids": [
+        9,
+        7,
+        6,
+        14,
+        11,
+        39,
+        8,
+        5,
+        38,
+        10
+      ]
+    },
+    {
+      "configuration": "E07",
+      "query_id": "Q04",
+      "tokens": [
+        "synchronous",
+        "machines"
+      ],
+      "retrieved_count": 16,
+      "ids": [
+        38,
+        49,
+        12,
+        41,
+        11,
+        44,
+        9,
+        39,
+        6,
+        7
+      ]
+    },
+    {
+      "configuration": "E07",
+      "query_id": "Q05",
+      "tokens": [
+        "lithium",
+        "ion",
+        "batteries"
+      ],
+      "retrieved_count": 2,
+      "ids": [
+        16,
+        15
+      ]
+    },
+    {
+      "configuration": "E07",
+      "query_id": "Q06",
+      "tokens": [
+        "dc",
+        "converters"
+      ],
+      "retrieved_count": 21,
+      "ids": [
+        35,
+        33,
+        32,
+        40,
+        37,
+        20,
+        31,
+        21,
+        24,
+        49
+      ]
+    },
+    {
+      "configuration": "E07",
+      "query_id": "Q07",
+      "tokens": [
+        "power",
+        "electronic",
+        "converters"
+      ],
+      "retrieved_count": 14,
+      "ids": [
+        35,
+        49,
+        20,
+        50,
+        37,
+        36,
+        31,
+        48,
+        40,
+        38
+      ]
+    },
+    {
+      "configuration": "E07",
+      "query_id": "Q08",
+      "tokens": [
+        "gridforming",
+        "inverters"
+      ],
+      "retrieved_count": 10,
+      "ids": [
+        49,
+        45,
+        44,
+        35,
+        43,
+        50,
+        46,
+        52,
+        42,
+        34
+      ]
+    },
+    {
+      "configuration": "E07",
+      "query_id": "Q10",
+      "tokens": [
+        "voltage",
+        "stability"
+      ],
+      "retrieved_count": 26,
+      "ids": [
+        34,
+        35,
+        33,
+        49,
+        31,
+        32,
+        44,
+        36,
+        40,
+        45
+      ]
+    },
+    {
+      "configuration": "E07",
+      "query_id": "Q11",
+      "tokens": [
+        "renewable",
+        "energy",
+        "generation"
+      ],
+      "retrieved_count": 29,
+      "ids": [
+        53,
+        35,
+        49,
+        48,
+        51,
+        37,
+        44,
+        50,
+        63,
+        32
+      ]
+    },
+    {
+      "configuration": "E07",
+      "query_id": "Q15",
+      "tokens": [
+        "50",
+        "hz",
+        "frequency"
+      ],
+      "retrieved_count": 19,
+      "ids": [
+        44,
+        49,
+        42,
+        35,
+        12,
+        41,
+        45,
+        22,
+        25,
+        20
+      ]
+    },
+    {
+      "configuration": "E08",
+      "query_id": "Q01",
+      "tokens": [
+        "artificial",
+        "neural",
+        "networks"
+      ],
+      "retrieved_count": 6,
+      "ids": [
+        2,
+        37,
+        3,
+        35,
+        1,
+        30
+      ]
+    },
+    {
+      "configuration": "E08",
+      "query_id": "Q03",
+      "tokens": [
+        "induction",
+        "motor"
+      ],
+      "retrieved_count": 15,
+      "ids": [
+        9,
+        7,
+        6,
+        14,
+        11,
+        39,
+        8,
+        5,
+        38,
+        10
+      ]
+    },
+    {
+      "configuration": "E08",
+      "query_id": "Q04",
+      "tokens": [
+        "synchronous",
+        "machines"
+      ],
+      "retrieved_count": 16,
+      "ids": [
+        38,
+        49,
+        12,
+        41,
+        11,
+        44,
+        9,
+        39,
+        6,
+        7
+      ]
+    },
+    {
+      "configuration": "E08",
+      "query_id": "Q05",
+      "tokens": [
+        "lithium",
+        "ion",
+        "batteries"
+      ],
+      "retrieved_count": 6,
+      "ids": [
+        16,
+        15,
+        17,
+        19,
+        18,
+        64
+      ]
+    },
+    {
+      "configuration": "E08",
+      "query_id": "Q06",
+      "tokens": [
+        "dc",
+        "converters"
+      ],
+      "retrieved_count": 21,
+      "ids": [
+        35,
+        33,
+        31,
+        32,
+        40,
+        37,
+        38,
+        20,
+        24,
+        49
+      ]
+    },
+    {
+      "configuration": "E08",
+      "query_id": "Q07",
+      "tokens": [
+        "power",
+        "electronic",
+        "converters"
+      ],
+      "retrieved_count": 14,
+      "ids": [
+        35,
+        49,
+        20,
+        50,
+        37,
+        31,
+        36,
+        48,
+        40,
+        38
+      ]
+    },
+    {
+      "configuration": "E08",
+      "query_id": "Q08",
+      "tokens": [
+        "grid",
+        "forming",
+        "inverters"
+      ],
+      "retrieved_count": 12,
+      "ids": [
+        49,
+        35,
+        45,
+        44,
+        50,
+        43,
+        33,
+        46,
+        34,
+        42
+      ]
+    },
+    {
+      "configuration": "E08",
+      "query_id": "Q10",
+      "tokens": [
+        "voltage",
+        "stability"
+      ],
+      "retrieved_count": 26,
+      "ids": [
+        34,
+        35,
+        49,
+        33,
+        31,
+        32,
+        44,
+        36,
+        40,
+        42
+      ]
+    },
+    {
+      "configuration": "E08",
+      "query_id": "Q11",
+      "tokens": [
+        "renewable",
+        "energy",
+        "generation"
+      ],
+      "retrieved_count": 29,
+      "ids": [
+        53,
+        35,
+        49,
+        48,
+        51,
+        37,
+        44,
+        50,
+        63,
+        32
+      ]
+    },
+    {
+      "configuration": "E08",
+      "query_id": "Q15",
+      "tokens": [
+        "hz",
+        "frequency"
+      ],
+      "retrieved_count": 20,
+      "ids": [
+        44,
+        49,
+        42,
+        35,
+        6,
+        41,
+        12,
+        45,
+        22,
+        36
+      ]
+    }
+  ],
+  "pools": {
+    "Q01": {
+      "2": {
+        "E01": 1,
+        "E02": 1,
+        "E03": 1,
+        "E04": 1,
+        "E05": 1,
+        "E06": 1,
+        "E07": 1,
+        "E08": 1
+      },
+      "37": {
+        "E01": 2,
+        "E02": 2,
+        "E03": 2,
+        "E04": 2,
+        "E05": 2,
+        "E06": 2,
+        "E07": 2,
+        "E08": 2
+      },
+      "3": {
+        "E01": 3,
+        "E02": 3,
+        "E03": 3,
+        "E04": 3,
+        "E05": 3,
+        "E06": 3,
+        "E07": 3,
+        "E08": 3
+      },
+      "35": {
+        "E01": 4,
+        "E02": 4,
+        "E03": 4,
+        "E04": 4,
+        "E05": 4,
+        "E06": 4,
+        "E07": 4,
+        "E08": 4
+      },
+      "30": {
+        "E01": 5,
+        "E02": 6,
+        "E03": 6,
+        "E04": 6,
+        "E05": 6,
+        "E06": 6,
+        "E07": 6,
+        "E08": 6
+      },
+      "1": {
+        "E02": 5,
+        "E03": 5,
+        "E04": 5,
+        "E05": 5,
+        "E06": 5,
+        "E07": 5,
+        "E08": 5
+      },
+      "5": {
+        "E05": 7,
+        "E06": 7
+      },
+      "31": {
+        "E05": 8,
+        "E06": 8
+      }
+    },
+    "Q03": {
+      "9": {
+        "E01": 1,
+        "E02": 1,
+        "E03": 1,
+        "E04": 1,
+        "E05": 1,
+        "E06": 1,
+        "E07": 1,
+        "E08": 1
+      },
+      "7": {
+        "E01": 2,
+        "E02": 2,
+        "E03": 2,
+        "E04": 2,
+        "E05": 2,
+        "E06": 2,
+        "E07": 2,
+        "E08": 2
+      },
+      "6": {
+        "E01": 3,
+        "E02": 3,
+        "E03": 3,
+        "E04": 3,
+        "E05": 3,
+        "E06": 3,
+        "E07": 3,
+        "E08": 3
+      },
+      "14": {
+        "E01": 4,
+        "E02": 4,
+        "E03": 4,
+        "E04": 4,
+        "E05": 4,
+        "E06": 4,
+        "E07": 4,
+        "E08": 4
+      },
+      "11": {
+        "E01": 5,
+        "E02": 5,
+        "E03": 5,
+        "E04": 5,
+        "E05": 5,
+        "E06": 5,
+        "E07": 5,
+        "E08": 5
+      },
+      "39": {
+        "E01": 6,
+        "E02": 6,
+        "E03": 6,
+        "E04": 6,
+        "E05": 8,
+        "E06": 6,
+        "E07": 6,
+        "E08": 6
+      },
+      "8": {
+        "E01": 7,
+        "E02": 7,
+        "E03": 7,
+        "E04": 7,
+        "E06": 8,
+        "E07": 7,
+        "E08": 7
+      },
+      "38": {
+        "E01": 8,
+        "E02": 9,
+        "E03": 9,
+        "E04": 9,
+        "E05": 9,
+        "E06": 7,
+        "E07": 9,
+        "E08": 9
+      },
+      "5": {
+        "E01": 9,
+        "E02": 8,
+        "E03": 8,
+        "E04": 8,
+        "E06": 9,
+        "E07": 8,
+        "E08": 8
+      },
+      "10": {
+        "E01": 10,
+        "E02": 10,
+        "E03": 10,
+        "E04": 10,
+        "E05": 10,
+        "E06": 10,
+        "E07": 10,
+        "E08": 10
+      },
+      "13": {
+        "E05": 6
+      },
+      "41": {
+        "E05": 7
+      }
+    },
+    "Q04": {
+      "38": {
+        "E01": 1,
+        "E02": 1,
+        "E03": 1,
+        "E04": 1,
+        "E05": 1,
+        "E06": 1,
+        "E07": 1,
+        "E08": 1
+      },
+      "49": {
+        "E01": 2,
+        "E02": 2,
+        "E03": 2,
+        "E04": 2,
+        "E05": 2,
+        "E06": 2,
+        "E07": 2,
+        "E08": 2
+      },
+      "12": {
+        "E01": 3,
+        "E02": 3,
+        "E03": 3,
+        "E04": 3,
+        "E05": 3,
+        "E06": 5,
+        "E07": 3,
+        "E08": 3
+      },
+      "41": {
+        "E01": 4,
+        "E02": 4,
+        "E03": 4,
+        "E04": 4,
+        "E05": 8,
+        "E06": 7,
+        "E07": 4,
+        "E08": 4
+      },
+      "44": {
+        "E01": 5,
+        "E02": 6,
+        "E03": 6,
+        "E04": 6,
+        "E05": 9,
+        "E06": 10,
+        "E07": 6,
+        "E08": 6
+      },
+      "9": {
+        "E01": 6,
+        "E02": 7,
+        "E03": 7,
+        "E04": 7,
+        "E05": 6,
+        "E06": 6,
+        "E07": 7,
+        "E08": 7
+      },
+      "11": {
+        "E01": 7,
+        "E02": 5,
+        "E03": 5,
+        "E04": 5,
+        "E05": 4,
+        "E06": 3,
+        "E07": 5,
+        "E08": 5
+      },
+      "39": {
+        "E01": 8,
+        "E02": 8,
+        "E03": 8,
+        "E04": 8,
+        "E05": 5,
+        "E06": 4,
+        "E07": 8,
+        "E08": 8
+      },
+      "6": {
+        "E01": 9,
+        "E02": 9,
+        "E03": 9,
+        "E04": 9,
+        "E05": 10,
+        "E06": 9,
+        "E07": 9,
+        "E08": 9
+      },
+      "7": {
+        "E01": 10,
+        "E02": 10,
+        "E03": 10,
+        "E04": 10,
+        "E07": 10,
+        "E08": 10
+      },
+      "13": {
+        "E05": 7,
+        "E06": 8
+      }
+    },
+    "Q05": {
+      "16": {
+        "E01": 1,
+        "E02": 1,
+        "E03": 1,
+        "E04": 1,
+        "E05": 1,
+        "E06": 1,
+        "E07": 1,
+        "E08": 1
+      },
+      "15": {
+        "E01": 2,
+        "E02": 2,
+        "E03": 2,
+        "E04": 2,
+        "E05": 2,
+        "E06": 2,
+        "E07": 2,
+        "E08": 2
+      },
+      "17": {
+        "E04": 3,
+        "E05": 3,
+        "E06": 3,
+        "E08": 3
+      },
+      "19": {
+        "E04": 4,
+        "E05": 5,
+        "E06": 5,
+        "E08": 4
+      },
+      "18": {
+        "E04": 5,
+        "E05": 4,
+        "E06": 4,
+        "E08": 5
+      },
+      "64": {
+        "E04": 6,
+        "E05": 6,
+        "E06": 6,
+        "E08": 6
+      }
+    },
+    "Q06": {
+      "35": {
+        "E01": 1,
+        "E02": 1,
+        "E03": 1,
+        "E04": 1,
+        "E05": 1,
+        "E06": 1,
+        "E07": 1,
+        "E08": 1
+      },
+      "32": {
+        "E01": 2,
+        "E02": 3,
+        "E03": 3,
+        "E04": 4,
+        "E05": 4,
+        "E06": 4,
+        "E07": 3,
+        "E08": 4
+      },
+      "37": {
+        "E01": 3,
+        "E02": 5,
+        "E03": 5,
+        "E04": 6,
+        "E05": 9,
+        "E06": 8,
+        "E07": 5,
+        "E08": 6
+      },
+      "40": {
+        "E01": 4,
+        "E02": 4,
+        "E03": 4,
+        "E04": 5,
+        "E05": 5,
+        "E06": 5,
+        "E07": 4,
+        "E08": 5
+      },
+      "31": {
+        "E01": 5,
+        "E02": 7,
+        "E03": 7,
+        "E04": 3,
+        "E05": 2,
+        "E06": 2,
+        "E07": 7,
+        "E08": 3
+      },
+      "20": {
+        "E01": 6,
+        "E02": 6,
+        "E03": 6,
+        "E04": 8,
+        "E07": 6,
+        "E08": 8
+      },
+      "33": {
+        "E01": 7,
+        "E02": 2,
+        "E03": 2,
+        "E04": 2,
+        "E05": 3,
+        "E06": 3,
+        "E07": 2,
+        "E08": 2
+      },
+      "21": {
+        "E01": 8,
+        "E02": 8,
+        "E03": 8,
+        "E05": 8,
+        "E06": 7,
+        "E07": 8
+      },
+      "22": {
+        "E01": 9,
+        "E06": 9
+      },
+      "49": {
+        "E01": 10,
+        "E02": 10,
+        "E03": 10,
+        "E04": 10,
+        "E07": 10,
+        "E08": 10
+      },
+      "24": {
+        "E02": 9,
+        "E03": 9,
+        "E04": 9,
+        "E07": 9,
+        "E08": 9
+      },
+      "38": {
+        "E04": 7,
+        "E08": 7
+      },
+      "9": {
+        "E05": 6,
+        "E06": 6
+      },
+      "8": {
+        "E05": 7
+      },
+      "6": {
+        "E05": 10,
+        "E06": 10
+      }
+    },
+    "Q07": {
+      "35": {
+        "E01": 1,
+        "E02": 1,
+        "E03": 1,
+        "E04": 1,
+        "E05": 1,
+        "E06": 1,
+        "E07": 1,
+        "E08": 1
+      },
+      "49": {
+        "E01": 2,
+        "E02": 2,
+        "E03": 2,
+        "E04": 2,
+        "E05": 2,
+        "E06": 2,
+        "E07": 2,
+        "E08": 2
+      },
+      "50": {
+        "E01": 3,
+        "E02": 4,
+        "E03": 4,
+        "E04": 4,
+        "E06": 6,
+        "E07": 4,
+        "E08": 4
+      },
+      "36": {
+        "E01": 4,
+        "E02": 6,
+        "E03": 6,
+        "E04": 7,
+        "E06": 9,
+        "E07": 6,
+        "E08": 7
+      },
+      "31": {
+        "E01": 5,
+        "E02": 7,
+        "E03": 7,
+        "E04": 6,
+        "E05": 4,
+        "E06": 3,
+        "E07": 7,
+        "E08": 6
+      },
+      "37": {
+        "E01": 6,
+        "E02": 5,
+        "E03": 5,
+        "E04": 5,
+        "E05": 10,
+        "E06": 7,
+        "E07": 5,
+        "E08": 5
+      },
+      "20": {
+        "E01": 7,
+        "E02": 3,
+        "E03": 3,
+        "E04": 3,
+        "E05": 9,
+        "E06": 5,
+        "E07": 3,
+        "E08": 3
+      },
+      "38": {
+        "E01": 8,
+        "E02": 10,
+        "E03": 10,
+        "E04": 10,
+        "E07": 10,
+        "E08": 10
+      },
+      "40": {
+        "E01": 9,
+        "E02": 9,
+        "E03": 9,
+        "E04": 9,
+        "E05": 7,
+        "E06": 4,
+        "E07": 9,
+        "E08": 9
+      },
+      "17": {
+        "E01": 10
+      },
+      "48": {
+        "E02": 8,
+        "E03": 8,
+        "E04": 8,
+        "E06": 10,
+        "E07": 8,
+        "E08": 8
+      },
+      "34": {
+        "E05": 3
+      },
+      "32": {
+        "E05": 5
+      },
+      "44": {
+        "E05": 6
+      },
+      "33": {
+        "E05": 8
+      },
+      "6": {
+        "E06": 8
+      }
+    },
+    "Q08": {
+      "49": {
+        "E01": 1,
+        "E02": 1,
+        "E03": 1,
+        "E04": 1,
+        "E05": 1,
+        "E06": 1,
+        "E07": 1,
+        "E08": 1
+      },
+      "45": {
+        "E01": 2,
+        "E02": 2,
+        "E03": 2,
+        "E04": 3,
+        "E05": 2,
+        "E06": 2,
+        "E07": 2,
+        "E08": 3
+      },
+      "35": {
+        "E01": 3,
+        "E02": 4,
+        "E03": 4,
+        "E04": 2,
+        "E05": 3,
+        "E06": 3,
+        "E07": 4,
+        "E08": 2
+      },
+      "44": {
+        "E01": 4,
+        "E02": 3,
+        "E03": 3,
+        "E04": 4,
+        "E05": 5,
+        "E06": 5,
+        "E07": 3,
+        "E08": 4
+      },
+      "46": {
+        "E01": 5,
+        "E02": 7,
+        "E03": 7,
+        "E04": 8,
+        "E05": 9,
+        "E06": 9,
+        "E07": 7,
+        "E08": 8
+      },
+      "43": {
+        "E01": 6,
+        "E02": 5,
+        "E03": 5,
+        "E04": 6,
+        "E05": 8,
+        "E06": 8,
+        "E07": 5,
+        "E08": 6
+      },
+      "50": {
+        "E01": 7,
+        "E02": 6,
+        "E03": 6,
+        "E04": 5,
+        "E05": 7,
+        "E06": 7,
+        "E07": 6,
+        "E08": 5
+      },
+      "42": {
+        "E01": 8,
+        "E02": 9,
+        "E03": 9,
+        "E04": 10,
+        "E07": 9,
+        "E08": 10
+      },
+      "34": {
+        "E01": 9,
+        "E02": 10,
+        "E03": 10,
+        "E04": 9,
+        "E07": 10,
+        "E08": 9
+      },
+      "52": {
+        "E02": 8,
+        "E03": 8,
+        "E07": 8
+      },
+      "33": {
+        "E04": 7,
+        "E05": 6,
+        "E06": 6,
+        "E08": 7
+      },
+      "48": {
+        "E05": 4,
+        "E06": 4
+      },
+      "37": {
+        "E05": 10,
+        "E06": 10
+      }
+    },
+    "Q10": {
+      "34": {
+        "E01": 1,
+        "E02": 1,
+        "E03": 1,
+        "E04": 1,
+        "E05": 1,
+        "E06": 1,
+        "E07": 1,
+        "E08": 1
+      },
+      "35": {
+        "E01": 2,
+        "E02": 2,
+        "E03": 2,
+        "E04": 2,
+        "E05": 2,
+        "E06": 2,
+        "E07": 2,
+        "E08": 2
+      },
+      "33": {
+        "E01": 3,
+        "E02": 3,
+        "E03": 3,
+        "E04": 4,
+        "E05": 4,
+        "E06": 4,
+        "E07": 3,
+        "E08": 4
+      },
+      "31": {
+        "E01": 4,
+        "E02": 5,
+        "E03": 5,
+        "E04": 5,
+        "E05": 5,
+        "E06": 5,
+        "E07": 5,
+        "E08": 5
+      },
+      "49": {
+        "E01": 5,
+        "E02": 4,
+        "E03": 4,
+        "E04": 3,
+        "E05": 3,
+        "E06": 3,
+        "E07": 4,
+        "E08": 3
+      },
+      "32": {
+        "E01": 6,
+        "E02": 6,
+        "E03": 6,
+        "E04": 6,
+        "E05": 6,
+        "E06": 6,
+        "E07": 6,
+        "E08": 6
+      },
+      "36": {
+        "E01": 7,
+        "E02": 8,
+        "E03": 8,
+        "E04": 8,
+        "E05": 8,
+        "E06": 8,
+        "E07": 8,
+        "E08": 8
+      },
+      "44": {
+        "E01": 8,
+        "E02": 7,
+        "E03": 7,
+        "E04": 7,
+        "E05": 7,
+        "E06": 7,
+        "E07": 7,
+        "E08": 7
+      },
+      "40": {
+        "E01": 9,
+        "E02": 9,
+        "E03": 9,
+        "E04": 9,
+        "E05": 9,
+        "E06": 9,
+        "E07": 9,
+        "E08": 9
+      },
+      "45": {
+        "E01": 10,
+        "E02": 10,
+        "E03": 10,
+        "E07": 10
+      },
+      "42": {
+        "E04": 10,
+        "E06": 10,
+        "E08": 10
+      },
+      "8": {
+        "E05": 10
+      }
+    },
+    "Q11": {
+      "35": {
+        "E01": 1,
+        "E02": 2,
+        "E03": 2,
+        "E04": 2,
+        "E05": 2,
+        "E06": 2,
+        "E07": 2,
+        "E08": 2
+      },
+      "51": {
+        "E01": 2,
+        "E02": 5,
+        "E03": 5,
+        "E04": 5,
+        "E05": 4,
+        "E06": 5,
+        "E07": 5,
+        "E08": 5
+      },
+      "49": {
+        "E01": 3,
+        "E02": 3,
+        "E03": 3,
+        "E04": 3,
+        "E05": 3,
+        "E06": 3,
+        "E07": 3,
+        "E08": 3
+      },
+      "37": {
+        "E01": 4,
+        "E02": 6,
+        "E03": 6,
+        "E04": 6,
+        "E05": 6,
+        "E06": 6,
+        "E07": 6,
+        "E08": 6
+      },
+      "44": {
+        "E01": 5,
+        "E02": 7,
+        "E03": 7,
+        "E04": 7,
+        "E05": 7,
+        "E06": 7,
+        "E07": 7,
+        "E08": 7
+      },
+      "48": {
+        "E01": 6,
+        "E02": 4,
+        "E03": 4,
+        "E04": 4,
+        "E05": 5,
+        "E06": 4,
+        "E07": 4,
+        "E08": 4
+      },
+      "16": {
+        "E01": 7
+      },
+      "32": {
+        "E01": 8,
+        "E02": 10,
+        "E03": 10,
+        "E04": 10,
+        "E06": 10,
+        "E07": 10,
+        "E08": 10
+      },
+      "42": {
+        "E01": 9
+      },
+      "31": {
+        "E01": 10
+      },
+      "53": {
+        "E02": 1,
+        "E03": 1,
+        "E04": 1,
+        "E05": 1,
+        "E06": 1,
+        "E07": 1,
+        "E08": 1
+      },
+      "50": {
+        "E02": 8,
+        "E03": 8,
+        "E04": 8,
+        "E05": 9,
+        "E06": 8,
+        "E07": 8,
+        "E08": 8
+      },
+      "63": {
+        "E02": 9,
+        "E03": 9,
+        "E04": 9,
+        "E05": 10,
+        "E06": 9,
+        "E07": 9,
+        "E08": 9
+      },
+      "34": {
+        "E05": 8
+      }
+    },
+    "Q15": {
+      "44": {
+        "E01": 1,
+        "E02": 1,
+        "E03": 1,
+        "E04": 1,
+        "E05": 1,
+        "E06": 1,
+        "E07": 1,
+        "E08": 1
+      },
+      "49": {
+        "E01": 2,
+        "E02": 2,
+        "E03": 2,
+        "E04": 2,
+        "E05": 2,
+        "E06": 2,
+        "E07": 2,
+        "E08": 2
+      },
+      "42": {
+        "E01": 3,
+        "E02": 3,
+        "E03": 3,
+        "E04": 3,
+        "E05": 4,
+        "E06": 4,
+        "E07": 3,
+        "E08": 3
+      },
+      "35": {
+        "E01": 4,
+        "E02": 4,
+        "E03": 4,
+        "E04": 4,
+        "E05": 3,
+        "E06": 3,
+        "E07": 4,
+        "E08": 4
+      },
+      "12": {
+        "E01": 5,
+        "E02": 5,
+        "E03": 5,
+        "E04": 5,
+        "E05": 5,
+        "E06": 5,
+        "E07": 5,
+        "E08": 7
+      },
+      "45": {
+        "E01": 6,
+        "E02": 7,
+        "E03": 7,
+        "E04": 7,
+        "E05": 7,
+        "E06": 7,
+        "E07": 7,
+        "E08": 8
+      },
+      "41": {
+        "E01": 7,
+        "E02": 6,
+        "E03": 6,
+        "E04": 6,
+        "E05": 6,
+        "E06": 6,
+        "E07": 6,
+        "E08": 6
+      },
+      "22": {
+        "E01": 8,
+        "E02": 8,
+        "E03": 8,
+        "E04": 8,
+        "E05": 8,
+        "E06": 8,
+        "E07": 8,
+        "E08": 9
+      },
+      "25": {
+        "E01": 9,
+        "E02": 9,
+        "E03": 9,
+        "E04": 9,
+        "E05": 9,
+        "E06": 9,
+        "E07": 9
+      },
+      "20": {
+        "E01": 10,
+        "E02": 10,
+        "E03": 10,
+        "E07": 10
+      },
+      "36": {
+        "E04": 10,
+        "E05": 10,
+        "E06": 10,
+        "E08": 10
+      },
+      "6": {
+        "E08": 5
+      }
+    }
+  },
+  "judgments": {
+    "Q01": {
+      "1": "Relevant",
+      "2": "Relevant",
+      "3": "Relevant",
+      "5": "Relevant",
+      "30": "Not relevant",
+      "31": "Not relevant",
+      "35": "Not relevant",
+      "37": "Not relevant"
+    },
+    "Q03": {
+      "5": "Relevant",
+      "6": "Relevant",
+      "7": "Relevant",
+      "11": "Relevant",
+      "14": "Relevant",
+      "8": "Not relevant",
+      "9": "Not relevant",
+      "10": "Not relevant",
+      "13": "Not relevant",
+      "38": "Not relevant",
+      "39": "Not relevant",
+      "41": "Not relevant"
+    },
+    "Q04": {
+      "7": "Relevant",
+      "12": "Relevant",
+      "13": "Relevant",
+      "38": "Relevant",
+      "39": "Relevant",
+      "44": "Relevant",
+      "49": "Relevant",
+      "6": "Not relevant",
+      "9": "Not relevant",
+      "11": "Not relevant",
+      "41": "Not relevant"
+    },
+    "Q05": {
+      "15": "Relevant",
+      "16": "Relevant",
+      "17": "Relevant",
+      "18": "Not relevant",
+      "19": "Not relevant",
+      "64": "Not relevant"
+    },
+    "Q06": {
+      "20": "Relevant",
+      "31": "Relevant",
+      "32": "Relevant",
+      "33": "Relevant",
+      "35": "Relevant",
+      "40": "Relevant",
+      "6": "Not relevant",
+      "8": "Not relevant",
+      "9": "Not relevant",
+      "21": "Not relevant",
+      "22": "Not relevant",
+      "24": "Not relevant",
+      "37": "Not relevant",
+      "38": "Not relevant",
+      "49": "Not relevant"
+    },
+    "Q07": {
+      "6": "Relevant",
+      "17": "Relevant",
+      "20": "Relevant",
+      "31": "Relevant",
+      "32": "Relevant",
+      "33": "Relevant",
+      "34": "Relevant",
+      "35": "Relevant",
+      "36": "Relevant",
+      "40": "Relevant",
+      "44": "Relevant",
+      "49": "Relevant",
+      "50": "Relevant",
+      "37": "Not relevant",
+      "38": "Not relevant",
+      "48": "Not relevant"
+    },
+    "Q08": {
+      "35": "Relevant",
+      "43": "Relevant",
+      "44": "Relevant",
+      "45": "Relevant",
+      "46": "Relevant",
+      "49": "Relevant",
+      "50": "Relevant",
+      "52": "Relevant",
+      "33": "Not relevant",
+      "34": "Not relevant",
+      "37": "Not relevant",
+      "42": "Not relevant",
+      "48": "Not relevant"
+    },
+    "Q10": {
+      "34": "Relevant",
+      "42": "Relevant",
+      "49": "Relevant",
+      "8": "Not relevant",
+      "31": "Not relevant",
+      "32": "Not relevant",
+      "33": "Not relevant",
+      "35": "Not relevant",
+      "36": "Not relevant",
+      "40": "Not relevant",
+      "44": "Not relevant",
+      "45": "Not relevant"
+    },
+    "Q11": {
+      "35": "Relevant",
+      "37": "Relevant",
+      "44": "Relevant",
+      "48": "Relevant",
+      "49": "Relevant",
+      "51": "Relevant",
+      "53": "Relevant",
+      "63": "Relevant",
+      "16": "Not relevant",
+      "31": "Not relevant",
+      "32": "Not relevant",
+      "34": "Not relevant",
+      "42": "Not relevant",
+      "50": "Not relevant"
+    },
+    "Q15": {
+      "12": "Relevant",
+      "22": "Relevant",
+      "25": "Relevant",
+      "36": "Relevant",
+      "41": "Relevant",
+      "49": "Relevant",
+      "6": "Not relevant",
+      "20": "Not relevant",
+      "35": "Not relevant",
+      "42": "Not relevant",
+      "44": "Not relevant",
+      "45": "Not relevant"
+    }
+  },
+  "performance": [
+    {
+      "configuration": "E01",
+      "name": "Baseline",
+      "tokens": 818000,
+      "vocabulary": 120134,
+      "postings": 192945,
+      "preprocessing_s": 0.5887555000081193,
+      "indexing_s": 0.12636579998070374,
+      "query_preprocessing_ms": 0.004349998198449612,
+      "retrieval_ms": 0.03614999586716294,
+      "reduction_vs_E01_pct": 0.0,
+      "reduction_vs_E04_pct": -6.476286704423595
+    },
+    {
+      "configuration": "E02",
+      "name": "Lowercase",
+      "tokens": 818000,
+      "vocabulary": 115525,
+      "postings": 182718,
+      "preprocessing_s": 0.6632327999977861,
+      "indexing_s": 0.1186998000193853,
+      "query_preprocessing_ms": 0.0047999987145885825,
+      "retrieval_ms": 0.038069995935074985,
+      "reduction_vs_E01_pct": 3.836549186741467,
+      "reduction_vs_E04_pct": -2.39127159279251
+    },
+    {
+      "configuration": "E03",
+      "name": "Stop-word removal",
+      "tokens": 660310,
+      "vocabulary": 115394,
+      "postings": 177883,
+      "preprocessing_s": 0.6908431999909226,
+      "indexing_s": 0.26566689999890514,
+      "query_preprocessing_ms": 0.00591999851167202,
+      "retrieval_ms": 0.03860999713651836,
+      "reduction_vs_E01_pct": 3.945594086603288,
+      "reduction_vs_E04_pct": -2.2751646325790853
+    },
+    {
+      "configuration": "E04",
+      "name": "Hyphen splitting",
+      "tokens": 672976,
+      "vocabulary": 112827,
+      "postings": 176257,
+      "preprocessing_s": 1.1333173000020906,
+      "indexing_s": 0.12439000001177192,
+      "query_preprocessing_ms": 0.008729993714950979,
+      "retrieval_ms": 0.03904000041075051,
+      "reduction_vs_E01_pct": 6.08237468160554,
+      "reduction_vs_E04_pct": 0.0
+    },
+    {
+      "configuration": "E05",
+      "name": "Porter stemming",
+      "tokens": 672976,
+      "vocabulary": 108230,
+      "postings": 161503,
+      "preprocessing_s": 1.2005475999903865,
+      "indexing_s": 0.0954650999919977,
+      "query_preprocessing_ms": 0.0105600047390908,
+      "retrieval_ms": 0.04677000397350639,
+      "reduction_vs_E01_pct": 9.90893502255814,
+      "reduction_vs_E04_pct": 4.074379359550462
+    },
+    {
+      "configuration": "E06",
+      "name": "WordNet lemmatization",
+      "tokens": 672976,
+      "vocabulary": 109625,
+      "postings": 165132,
+      "preprocessing_s": 1.2366630999895278,
+      "indexing_s": 0.10272399999666959,
+      "query_preprocessing_ms": 0.015120001626200974,
+      "retrieval_ms": 0.0547999981790781,
+      "reduction_vs_E01_pct": 8.747731699602113,
+      "reduction_vs_E04_pct": 2.837973180178499
+    },
+    {
+      "configuration": "E07",
+      "name": "Hyphen merging",
+      "tokens": 660308,
+      "vocabulary": 115084,
+      "postings": 177652,
+      "preprocessing_s": 1.1305575000005774,
+      "indexing_s": 0.12402760001714341,
+      "query_preprocessing_ms": 0.01486999390181154,
+      "retrieval_ms": 0.04615000216290355,
+      "reduction_vs_E01_pct": 4.203639269482407,
+      "reduction_vs_E04_pct": -2.000407703829765
+    },
+    {
+      "configuration": "E08",
+      "name": "Numerical removal",
+      "tokens": 333289,
+      "vocabulary": 19286,
+      "postings": 69962,
+      "preprocessing_s": 1.1387446000007913,
+      "indexing_s": 0.05957860001944937,
+      "query_preprocessing_ms": 0.008210001396946609,
+      "retrieval_ms": 0.03611999563872814,
+      "reduction_vs_E01_pct": 83.94626000965589,
+      "reduction_vs_E04_pct": 82.90657378109849
+    }
+  ],
+  "environment": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.7"
+}
